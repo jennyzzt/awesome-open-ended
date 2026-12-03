@@ -82,6 +82,10 @@ EvoStar, 2021. [[Paper]](https://link.springer.com/chapter/10.1007/978-3-030-726
 *Sam Earle; Julian Togelius; L. B. Soros* <br>
 IEEE Conference on Games, 2021. [[Paper]](https://ieeexplore.ieee.org/abstract/document/9619042)
 
+* **The MineRL BASALT Competition on Learning from Human Feedback** <br>
+*Rohin Shah, Cody Wild, Steven H. Wang, Neel Alex, Brandon Houghton, William Guss, Sharada Mohanty, Anssi Kanervisto, Stephanie Milani, Nicholay Topin, Pieter Abbeel, Stuart Russell, Anca Dragan* <br>
+NeurIPS Competition Track, 2021. [[Paper]](https://arxiv.org/abs/2107.01969)
+
 * **Open-ended search for environments and adapted agents using map-elites** <br>
 *Emma Stensby Norstein, Kai Olav Ellefsen, Kyrre Glette* <br>
 EvoStar, 2022. [[Paper]](https://arxiv.org/pdf/2305.01153.pdf) [[Code]](https://github.com/EmmaStensby/environment-map)
@@ -182,6 +186,10 @@ CoG, 2023. [[Paper]](https://arxiv.org/abs/2305.18243)
 *Muhammad U. Nasir, Michael Beukman, Steven James, Christopher W. Cleghorn* <br>
 GECCO, 2023. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3583133.3590576?casa_token=HxaGW9kHx3UAAAAA:7_JPaFAbzDZ_rlZqDDku_X-eb46ZRj87iz-rVDVpWs6NBHHoHXHL_3FdmpkajDdSQQi07kOxCElYMLA) [[Code]](https://github.com/umair-nasir14/ATEP)
 
+
+* **BEDD: The MineRL BASALT Evaluation and Demonstrations Dataset for Training and Benchmarking Agents that Solve Fuzzy Tasks** <br>
+*Stephanie Milani, Anssi Kanervisto, Karolis Ramanauskas, Sander Schulhoff, Brandon Houghton, Rohin Shah* <br>
+NeurIPS Datasets and Benchmarks Track, 2023. [[Paper]](https://arxiv.org/abs/2312.02405) [[Code]](https://github.com/minerllabs/basalt-benchmark)
 
 * **OMNI: Open-endedness via Models of human Notions of Interestingness** <br>
 *Jenny Zhang, Joel Lehman, Kenneth Stanley, Jeff Clune* <br>
